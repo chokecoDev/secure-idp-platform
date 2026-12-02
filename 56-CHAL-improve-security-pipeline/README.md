@@ -34,5 +34,3 @@ Diseña y justifica tu estrategia respondiendo a estos 3 frentes:
 1. **Rediseño del pipeline:** ¿Cómo reestructuras las etapas, qué permanece bloqueante en el PR, qué cambia de momento/frecuencia y qué optimizaciones técnicas aplicas?
 2. **Trade-offs de seguridad y FinOps:** ¿Qué riesgo residual introduces al acelerar el PR y qué controles compensatorios (en CI/CD o en runtime) propones para cubrirlo sin disparar el gasto de infraestructura?
 3. **Gestión de stakeholders:** En 3 o 4 líneas, ¿cómo le presentas esta propuesta al VP de Ingeniería (que exige velocidad) y al CISO (que teme perder visibilidad)?
-
-Lanza tu arquitectura y la desarmamos juntos.
