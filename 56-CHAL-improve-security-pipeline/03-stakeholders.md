@@ -1,0 +1,3 @@
+## 3. Comunicación Ejecutiva (VP de Ingeniería y CISO)
+
+> Con esta propuesta reduciremos el tiempo promedio de validación en Pull Requests de **40 a 4 minutos (90% de mejora)** sin sacrificar la rigurosidad de los análisis antes de Producción. Esta optimización genera un ahorro directo en costos de infraestructura CI que podrá reinvertirse en otras iniciativas prioritarias, al tiempo que garantiza la trazabilidad y auditoría completa de todos los escaneos exigidos por normativas como PCI-DSS. Si ambos están alineados, implementamos el piloto esta semana y revisamos las métricas de impacto en 15 días.
